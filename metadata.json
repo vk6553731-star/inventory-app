@@ -1,0 +1,6 @@
+{
+  "name": "Kuka Inventory Pro",
+  "description": "A comprehensive inventory management system for tracking purchases, sales, bookings, and detailed reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /sqlite_backup/{document=**} {
+      allow read, write: if true;
+    }
+    match /image_uploads/{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

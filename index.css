@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-[#1e293b] antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-5 py-2.5 bg-gradient-to-r from-red-600 to-[#cc181e] text-white rounded-xl font-bold hover:brightness-105 hover:shadow-[0_8px_25px_-4px_rgba(204,24,30,0.25)] transition-all shadow-md active:scale-[0.98];
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-[#cc181e] focus:ring-4 focus:ring-[#cc181e]/10 outline-none transition-all;
+  }
+}
+
+/* Custom Premium Scrollbar with vibrant theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Premium Styling and Layout Utilities */
+.card-premium {
+  @apply bg-white border border-slate-200/60 shadow-[0_5px_22px_-4px_rgba(0,0,0,0.02),0_12px_32px_-10px_rgba(0,0,0,0.03)] rounded-2xl transition-all duration-300;
+}
+
+.card-premium-hover {
+  @apply hover:shadow-[0_20px_45px_-12px_rgba(204,24,30,0.05),0_10px_20px_-8px_rgba(0,0,0,0.02)] hover:-translate-y-0.5 duration-300;
+}
+
+/* Glassmorphism details */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Luxury brand gradient accents */
+.text-gradient-red {
+  background: linear-gradient(135deg, #e11d48 0%, #cc181e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-red-soft {
+  background: linear-gradient(135deg, rgba(204, 24, 30, 0.03) 0%, rgba(244, 63, 94, 0.01) 100%);
+}
+
+.bg-designer-grid {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.08) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* Vibrant Corporate Custom Badges */
+.badge-corporate {
+  @apply px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wide rounded-lg border inline-flex items-center gap-1.5;
+}
+
+.badge-corp-red {
+  background: linear-gradient(135deg, rgba(204, 24, 30, 0.06) 0%, rgba(244, 63, 94, 0.06) 100%);
+  color: #cc181e;
+  border-color: rgba(204, 24, 30, 0.12);
+}
+
+.badge-corp-blue {
+  background: linear-gradient(135deg, rgba(17, 98, 152, 0.06) 0%, rgba(30, 143, 220, 0.06) 100%);
+  color: #116298;
+  border-color: rgba(17, 98, 152, 0.12);
+}
+
+.badge-corp-green {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.06) 0%, rgba(52, 211, 153, 0.06) 100%);
+  color: #059669;
+  border-color: rgba(16, 185, 129, 0.12);
+}
+
+.badge-corp-amber {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.06) 0%, rgba(251, 191, 36, 0.06) 100%);
+  color: #d97706;
+  border-color: rgba(245, 158, 11, 0.12);
+}
+
+.badge-corp-indigo {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.06) 0%, rgba(129, 140, 248, 0.06) 100%);
+  color: #4f46e5;
+  border-color: rgba(99, 102, 241, 0.12);
+}
+
+.font-jakarta {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+
